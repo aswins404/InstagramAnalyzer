@@ -12,7 +12,7 @@ All processing happens locally in your browser. Your Instagram data never leaves
 
 Visit the website here:
 
-**https://aswins404.github.io/Instagram_Analyzer/**
+**https://aswins404.github.io/InstagramAnalyzer/**
 
 ---
 
